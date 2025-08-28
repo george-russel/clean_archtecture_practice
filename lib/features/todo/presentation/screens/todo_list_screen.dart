@@ -134,7 +134,7 @@ class TodoListScreen extends StatelessWidget {
               onPressed: () {
                 final title = controller.text.trim();
                 if (title.isNotEmpty) {
-                  context.read<TodoBloc>().add(AddTodo(TodoParams(
+                  context.read<TodoBloc>().add(AddTodoEvent(TodoParams(
                       title: title,
                       id: DateTime.now().microsecondsSinceEpoch.toString())));
                 }

@@ -4,9 +4,9 @@ abstract class TodoEvent {}
 
 class LoadTodos extends TodoEvent {}
 
-class AddTodo extends TodoEvent {
+class AddTodoEvent extends TodoEvent {
   final TodoParams params;
-  AddTodo(this.params);
+  AddTodoEvent(this.params);
 }
 
 class DeleteTodo extends TodoEvent {

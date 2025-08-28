@@ -14,7 +14,7 @@ class TodoBloc extends Bloc<TodoEvent, TodoState> {
     required this.toggleTodoUseCase,
   }) : super(TodoInitial()) {
     on<LoadTodos>(_onLoadTodos);
-    on<AddTodo>(_onAddTodo);
+    on<AddTodoEvent>(_onAddTodo);
     on<DeleteTodo>(_onDeleteTodo);
     on<ToggleTodo>(_onToggleTodo);
   }
@@ -41,7 +41,7 @@ class TodoBloc extends Bloc<TodoEvent, TodoState> {
   }
 
   // Event handler for AddTodo
-  Future<void> _onAddTodo(AddTodo event, Emitter<TodoState> emit) async {
+  Future<void> _onAddTodo(AddTodoEvent event, Emitter<TodoState> emit) async {
     try {
       final result = await addTodoUseCase(event.params);
 

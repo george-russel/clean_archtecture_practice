@@ -1,0 +1,845 @@
+{
+  "project_info": {
+    "name": "lib",
+    "path": "C:\\Users\\user\\StudioProjects\\clean_architecture_practice\\lib",
+    "generated_at": "2025-08-25T18:25:03.8496195",
+    "total_files": 40,
+    "total_size": 53817
+  },
+  "structure": {
+    "app_list.dart": {
+      "type": "file",
+      "info": {
+        "size": 1303,
+        "last_modified": "2025-08-25T18:25:02.8537389",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    "core": {
+      "errors": {
+        "error_handler.dart": {
+          "type": "file",
+          "info": {
+            "size": 771,
+            "last_modified": "2025-08-25T18:25:02.9207049",
+            "mime_type": "text/plain",
+            "extension": ".dart"
+          }
+        },
+        "exceptions.dart": {
+          "type": "file",
+          "info": {
+            "size": 2,
+            "last_modified": "2025-08-25T18:25:02.9387032",
+            "mime_type": "text/plain",
+            "extension": ".dart"
+          }
+        },
+        "failures.dart": {
+          "type": "file",
+          "info": {
+            "size": 382,
+            "last_modified": "2025-08-25T18:25:02.9497041",
+            "mime_type": "text/plain",
+            "extension": ".dart"
+          }
+        }
+      },
+      "navigations": {
+        "app_router.dart": {
+          "type": "file",
+          "info": {
+            "size": 2360,
+            "last_modified": "2025-08-25T18:25:02.9837057",
+            "mime_type": "text/plain",
+            "extension": ".dart"
+          }
+        }
+      },
+      "params": {
+        "login_params.dart": {
+          "type": "file",
+          "info": {
+            "size": 230,
+            "last_modified": "2025-08-25T18:25:03.0537052",
+            "mime_type": "text/plain",
+            "extension": ".dart"
+          }
+        },
+        "todo_params.dart": {
+          "type": "file",
+          "info": {
+            "size": 400,
+            "last_modified": "2025-08-25T18:25:03.0722238",
+            "mime_type": "text/plain",
+            "extension": ".dart"
+          }
+        }
+      },
+      "services": {
+        "api_service.dart": {
+          "type": "file",
+          "info": {
+            "size": 846,
+            "last_modified": "2025-08-25T18:25:03.0932231",
+            "mime_type": "text/plain",
+            "extension": ".dart"
+          }
+        },
+        "service_locator.dart": {
+          "type": "file",
+          "info": {
+            "size": 2751,
+            "last_modified": "2025-08-25T18:25:03.1062236",
+            "mime_type": "text/plain",
+            "extension": ".dart"
+          }
+        }
+      },
+      "utils": {
+        "app_colors.dart": {
+          "type": "file",
+          "info": {
+            "size": 272,
+            "last_modified": "2025-08-25T18:25:03.1252201",
+            "mime_type": "text/plain",
+            "extension": ".dart"
+          }
+        },
+        "app_routes.dart": {
+          "type": "file",
+          "info": {
+            "size": 153,
+            "last_modified": "2025-08-25T18:25:03.1352235",
+            "mime_type": "text/plain",
+            "extension": ".dart"
+          }
+        },
+        "assets.dart": {
+          "type": "file",
+          "info": {
+            "size": 95,
+            "last_modified": "2025-08-25T18:25:03.1482245",
+            "mime_type": "text/plain",
+            "extension": ".dart"
+          }
+        },
+        "constants.dart": {
+          "type": "file",
+          "info": {
+            "size": 0,
+            "last_modified": "2025-08-25T18:25:03.1662255",
+            "mime_type": "application/octet-stream",
+            "extension": ".dart"
+          }
+        }
+      }
+    },
+    "features": {
+      "login": {
+        "data": {
+          "datasources": {
+            "login_data_source.dart": {
+              "type": "file",
+              "info": {
+                "size": 1756,
+                "last_modified": "2025-08-25T18:25:03.2093164",
+                "mime_type": "text/plain",
+                "extension": ".dart"
+              }
+            }
+          },
+          "models": {
+            "user_model.dart": {
+              "type": "file",
+              "info": {
+                "size": 6598,
+                "last_modified": "2025-08-25T18:25:03.2314113",
+                "mime_type": "text/plain",
+                "extension": ".dart"
+              }
+            }
+          },
+          "repositories": {
+            "login_repository_impl.dart": {
+              "type": "file",
+              "info": {
+                "size": 1292,
+                "last_modified": "2025-08-25T18:25:03.2505146",
+                "mime_type": "text/plain",
+                "extension": ".dart"
+              }
+            }
+          }
+        },
+        "domain": {
+          "entities": {
+            "user_entity.dart": {
+              "type": "file",
+              "info": {
+                "size": 1831,
+                "last_modified": "2025-08-25T18:25:03.2835654",
+                "mime_type": "text/plain",
+                "extension": ".dart"
+              }
+            }
+          },
+          "repositories": {
+            "login_repository.dart": {
+              "type": "file",
+              "info": {
+                "size": 474,
+                "last_modified": "2025-08-25T18:25:03.3075649",
+                "mime_type": "text/plain",
+                "extension": ".dart"
+              }
+            }
+          },
+          "usecases": {
+            "get_profile.dart": {
+              "type": "file",
+              "info": {
+                "size": 536,
+                "last_modified": "2025-08-25T18:25:03.3296161",
+                "mime_type": "text/plain",
+                "extension": ".dart"
+              }
+            },
+            "login.dart": {
+              "type": "file",
+              "info": {
+                "size": 522,
+                "last_modified": "2025-08-25T18:25:03.3416161",
+                "mime_type": "text/plain",
+                "extension": ".dart"
+              }
+            }
+          }
+        },
+        "presentation": {
+          "bloc": {
+            "login_bloc.dart": {
+              "type": "file",
+              "info": {
+                "size": 1354,
+                "last_modified": "2025-08-25T18:25:03.3746198",
+                "mime_type": "text/plain",
+                "extension": ".dart"
+              }
+            },
+            "login_event.dart": {
+              "type": "file",
+              "info": {
+                "size": 338,
+                "last_modified": "2025-08-25T18:25:03.3886351",
+                "mime_type": "text/plain",
+                "extension": ".dart"
+              }
+            },
+            "login_state.dart": {
+              "type": "file",
+              "info": {
+                "size": 558,
+                "last_modified": "2025-08-25T18:25:03.4046174",
+                "mime_type": "text/plain",
+                "extension": ".dart"
+              }
+            }
+          },
+          "screens": {
+            "login.dart": {
+              "type": "file",
+              "info": {
+                "size": 9056,
+                "last_modified": "2025-08-25T18:25:03.440621",
+                "mime_type": "text/plain",
+                "extension": ".dart"
+              }
+            }
+          },
+          "widgets": {
+          }
+        }
+      },
+      "todo": {
+        "data": {
+          "datasources": {
+            "todo_data_source.dart": {
+              "type": "file",
+              "info": {
+                "size": 1934,
+                "last_modified": "2025-08-25T18:25:03.5326213",
+                "mime_type": "text/plain",
+                "extension": ".dart"
+              }
+            }
+          },
+          "models": {
+            "todo_model.dart": {
+              "type": "file",
+              "info": {
+                "size": 476,
+                "last_modified": "2025-08-25T18:25:03.5596165",
+                "mime_type": "text/plain",
+                "extension": ".dart"
+              }
+            }
+          },
+          "respositories": {
+            "todo_repository_impl.dart": {
+              "type": "file",
+              "info": {
+                "size": 1788,
+                "last_modified": "2025-08-25T18:25:03.5886176",
+                "mime_type": "text/plain",
+                "extension": ".dart"
+              }
+            }
+          }
+        },
+        "domain": {
+          "entities": {
+            "todo_entity.dart": {
+              "type": "file",
+              "info": {
+                "size": 422,
+                "last_modified": "2025-08-25T18:25:03.6156168",
+                "mime_type": "text/plain",
+                "extension": ".dart"
+              }
+            }
+          },
+          "respositories": {
+            "todo_repository.dart": {
+              "type": "file",
+              "info": {
+                "size": 608,
+                "last_modified": "2025-08-25T18:25:03.6346168",
+                "mime_type": "text/plain",
+                "extension": ".dart"
+              }
+            }
+          },
+          "usecases": {
+            "add_todo.dart": {
+              "type": "file",
+              "info": {
+                "size": 606,
+                "last_modified": "2025-08-25T18:25:03.6496158",
+                "mime_type": "text/plain",
+                "extension": ".dart"
+              }
+            },
+            "delete_todo.dart": {
+              "type": "file",
+              "info": {
+                "size": 489,
+                "last_modified": "2025-08-25T18:25:03.659617",
+                "mime_type": "text/plain",
+                "extension": ".dart"
+              }
+            },
+            "get_todo.dart": {
+              "type": "file",
+              "info": {
+                "size": 500,
+                "last_modified": "2025-08-25T18:25:03.6716181",
+                "mime_type": "text/plain",
+                "extension": ".dart"
+              }
+            },
+            "toggle_todo.dart": {
+              "type": "file",
+              "info": {
+                "size": 519,
+                "last_modified": "2025-08-25T18:25:03.6826148",
+                "mime_type": "text/plain",
+                "extension": ".dart"
+              }
+            }
+          }
+        },
+        "presentation": {
+          "bloc": {
+            "todo_bloc.dart": {
+              "type": "file",
+              "info": {
+                "size": 3612,
+                "last_modified": "2025-08-25T18:25:03.7096145",
+                "mime_type": "text/plain",
+                "extension": ".dart"
+              }
+            },
+            "todo_event.dart": {
+              "type": "file",
+              "info": {
+                "size": 400,
+                "last_modified": "2025-08-25T18:25:03.720616",
+                "mime_type": "text/plain",
+                "extension": ".dart"
+              }
+            },
+            "todo_state.dart": {
+              "type": "file",
+              "info": {
+                "size": 363,
+                "last_modified": "2025-08-25T18:25:03.7326148",
+                "mime_type": "text/plain",
+                "extension": ".dart"
+              }
+            }
+          },
+          "screens": {
+            "todo_list_screen.dart": {
+              "type": "file",
+              "info": {
+                "size": 5591,
+                "last_modified": "2025-08-25T18:25:03.7486162",
+                "mime_type": "text/plain",
+                "extension": ".dart"
+              }
+            }
+          },
+          "widgets": {
+          }
+        }
+      }
+    },
+    "general": {
+    },
+    "main.dart": {
+      "type": "file",
+      "info": {
+        "size": 666,
+        "last_modified": "2025-08-25T18:25:03.7976137",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    "shared": {
+      "widgets": {
+        "primary_button.dart": {
+          "type": "file",
+          "info": {
+            "size": 1257,
+            "last_modified": "2025-08-25T18:25:03.8056146",
+            "mime_type": "text/plain",
+            "extension": ".dart"
+          }
+        },
+        "scaffold_wrapper.dart": {
+          "type": "file",
+          "info": {
+            "size": 706,
+            "last_modified": "2025-08-25T18:25:03.8176179",
+            "mime_type": "text/plain",
+            "extension": ".dart"
+          }
+        }
+      }
+    }
+  },
+  "files": [
+    {
+      "path": "app_list.dart",
+      "content": "import 'package:clean_architecture_practice/core/utils/app_routes.dart';\r\nimport 'package:clean_architecture_practice/shared/widgets/primary_button.dart';\r\nimport 'package:clean_architecture_practice/shared/widgets/scaffold_wrapper.dart';\r\nimport 'package:flutter/material.dart';\r\nimport 'package:go_router/go_router.dart';\r\n\r\nclass AppList extends StatelessWidget {\r\n  const AppList({super.key});\r\n\r\n  @override\r\n  Widget build(BuildContext context) {\r\n    return ScaffoldWrapper(\r\n      child: Scaffold(\r\n        backgroundColor: Colors.transparent,\r\n        body: Padding(\r\n          padding: const EdgeInsets.all(16.0).copyWith(top: 50),\r\n          child: Column(\r\n            children: [\r\n              const Center(\r\n                  child: Text(\r\n                'App List',\r\n                style: TextStyle(fontSize: 20),\r\n              )),\r\n              const SizedBox(\r\n                height: 20,\r\n              ),\r\n              PrimaryButton(\r\n                label: 'Todo App',\r\n                onPressed: () => context.push(AppRoutes.todoScreen),\r\n              ),\r\n              PrimaryButton(\r\n                label: 'Login',\r\n                onPressed: () => context.push(AppRoutes.loginScreen),\r\n              )\r\n            ],\r\n          ),\r\n        ),\r\n      ),\r\n    );\r\n  }\r\n}\r\n",
+      "info": {
+        "size": 1303,
+        "last_modified": "2025-08-25T18:25:02.8537389",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "core\\errors\\error_handler.dart",
+      "content": "import 'dart:developer';\r\n\r\nimport 'package:clean_architecture_practice/core/errors/failures.dart';\r\nimport 'package:dartz/dartz.dart';\r\n\r\nFuture<Either<Failure, T>> handleNetworkError<T>(\r\n    Future<T> Function() apiCall) async {\r\n  try {\r\n    final response = await apiCall();\r\n    log('Response $response');\r\n    return Right(response);\r\n  } catch (e) {\r\n    // if (e is DioException) {\r\n    //   final customError = CustomDioException.fromDioError(e);\r\n    //   return Left(NetworkFailure(errorMessage: customError.customMessage));\r\n    // } else if (e is FirebaseException) {\r\n    //   return Left(NetworkFailure(errorMessage: e.message.toString()));}\r\n    return Left(NetworkFailure(\r\n        errorMessage: 'An unknown error occurred: ${e.toString()}'));\r\n  }\r\n}\r\n",
+      "info": {
+        "size": 771,
+        "last_modified": "2025-08-25T18:25:02.9207049",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "core\\errors\\exceptions.dart",
+      "content": "\r\n",
+      "info": {
+        "size": 2,
+        "last_modified": "2025-08-25T18:25:02.9387032",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "core\\errors\\failures.dart",
+      "content": "abstract class Failure {\r\n  final String errorMessage;\r\n\r\n  Failure({required this.errorMessage});\r\n}\r\n\r\nclass ServerFailure extends Failure {\r\n  ServerFailure({required super.errorMessage});\r\n}\r\n\r\nclass CacheFailure extends Failure {\r\n  CacheFailure({required super.errorMessage});\r\n}\r\n\r\nclass NetworkFailure extends Failure {\r\n  NetworkFailure({required super.errorMessage});\r\n}\r\n",
+      "info": {
+        "size": 382,
+        "last_modified": "2025-08-25T18:25:02.9497041",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "core\\navigations\\app_router.dart",
+      "content": "import 'package:clean_architecture_practice/app_list.dart';\r\nimport 'package:clean_architecture_practice/core/services/service_locator.dart';\r\nimport 'package:clean_architecture_practice/core/utils/app_routes.dart';\r\nimport 'package:clean_architecture_practice/features/login/domain/usecases/get_profile.dart';\r\nimport 'package:clean_architecture_practice/features/login/domain/usecases/login.dart';\r\nimport 'package:clean_architecture_practice/features/login/presentation/bloc/login_bloc.dart';\r\nimport 'package:clean_architecture_practice/features/todo/domain/usecases/add_todo.dart';\r\nimport 'package:flutter_bloc/flutter_bloc.dart';\r\nimport 'package:go_router/go_router.dart';\r\n\r\nimport '../../features/login/presentation/screens/login.dart';\r\nimport '../../features/todo/domain/usecases/delete_todo.dart';\r\nimport '../../features/todo/domain/usecases/get_todo.dart';\r\nimport '../../features/todo/domain/usecases/toggle_todo.dart';\r\nimport '../../features/todo/presentation/bloc/todo_bloc.dart';\r\nimport '../../features/todo/presentation/bloc/todo_event.dart';\r\nimport '../../features/todo/presentation/screens/todo_list_screen.dart';\r\n\r\nclass AppRouter {\r\n  static final GoRouter goRouter = GoRouter(\r\n    routes: [\r\n      GoRoute(\r\n        path: '/',\r\n        name: 'appList',\r\n        builder: (context, state) => const AppList(),\r\n      ),\r\n      GoRoute(\r\n        path: AppRoutes.todoScreen,\r\n        name: 'todoScreen',\r\n        builder: (context, state) {\r\n          return BlocProvider(\r\n            create: (_) {\r\n              return TodoBloc(\r\n                getTodosUseCase: locator<GetTodoUseCase>(),\r\n                addTodoUseCase: locator<AddTodoUseCase>(),\r\n                deleteTodoUseCase: locator<DeleteTodoUseCase>(),\r\n                toggleTodoUseCase: locator<ToggleTodoUseCase>(),\r\n              )..add(LoadTodos());\r\n            },\r\n            child: const TodoListScreen(),\r\n          );\r\n        },\r\n      ),\r\n      GoRoute(\r\n          path: AppRoutes.loginScreen,\r\n          name: 'loginScreen',\r\n          builder: (context, state) => BlocProvider(\r\n              create: (_) {\r\n                return LoginBloc(\r\n                    loginUseCase: locator<LoginUseCase>(),\r\n                    getProfileUseCase: locator<GetProfileUseCase>());\r\n              },\r\n              child: const LoginScreen()))\r\n    ],\r\n  );\r\n}\r\n",
+      "info": {
+        "size": 2360,
+        "last_modified": "2025-08-25T18:25:02.9837057",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "core\\params\\login_params.dart",
+      "content": "class LoginParams {\r\n  final String email;\r\n  final String password;\r\n\r\n  LoginParams({required this.email, required this.password});\r\n\r\n  Map<String, dynamic> toJson() => {\"email\": email.toLowerCase(), \"password\": password};\r\n}\r\n",
+      "info": {
+        "size": 230,
+        "last_modified": "2025-08-25T18:25:03.0537052",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "core\\params\\todo_params.dart",
+      "content": "class TodoParams {\r\n  final String title;\r\n  final String id;\r\n  final bool isDone;\r\n\r\n  const TodoParams({\r\n    required this.title,\r\n    required this.id,\r\n    this.isDone = false,\r\n  });\r\n\r\n  TodoParams copyWith({String? title, String? id, bool? isDone}) {\r\n    return TodoParams(\r\n      title: title ?? this.title,\r\n      id: id ?? this.id,\r\n      isDone: isDone ?? this.isDone,\r\n    );\r\n  }\r\n}\r\n",
+      "info": {
+        "size": 400,
+        "last_modified": "2025-08-25T18:25:03.0722238",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "core\\services\\api_service.dart",
+      "content": "import 'package:dio/dio.dart';\r\n\r\nclass ApiService {\r\n  final Dio _dio = Dio();\r\n\r\n  /// GET request\r\n  Future<Response> get(String url, {Map<String, dynamic>? queryParams}) async {\r\n    try {\r\n      final response =\r\n          await _dio.get(url, options: Options(headers: queryParams));\r\n      return response;\r\n    } on DioException catch (e) {\r\n      throw Exception('GET request failed: ${e.message}');\r\n    }\r\n  }\r\n\r\n  /// POST request\r\n  Future<Response> post(\r\n    String url, {\r\n    Map<String, dynamic>? data,\r\n    Map<String, dynamic>? queryParams,\r\n  }) async {\r\n    try {\r\n      final response = await _dio.post(\r\n        url,\r\n        data: data,\r\n        queryParameters: queryParams,\r\n      );\r\n      return response;\r\n    } on DioException catch (e) {\r\n      throw Exception('POST request failed: ${e.message}');\r\n    }\r\n  }\r\n}\r\n",
+      "info": {
+        "size": 846,
+        "last_modified": "2025-08-25T18:25:03.0932231",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "core\\services\\service_locator.dart",
+      "content": "import 'package:clean_architecture_practice/features/login/data/datasources/login_data_source.dart';\r\nimport 'package:clean_architecture_practice/features/login/data/repositories/login_repository_impl.dart';\r\nimport 'package:clean_architecture_practice/features/login/domain/repositories/login_repository.dart';\r\nimport 'package:clean_architecture_practice/features/login/domain/usecases/get_profile.dart';\r\nimport 'package:clean_architecture_practice/features/login/domain/usecases/login.dart';\r\nimport 'package:clean_architecture_practice/features/todo/data/datasources/todo_data_source.dart';\r\nimport 'package:clean_architecture_practice/features/todo/domain/respositories/todo_repository.dart';\r\nimport 'package:clean_architecture_practice/features/todo/domain/usecases/add_todo.dart';\r\nimport 'package:clean_architecture_practice/features/todo/domain/usecases/delete_todo.dart';\r\nimport 'package:clean_architecture_practice/features/todo/domain/usecases/get_todo.dart';\r\nimport 'package:clean_architecture_practice/features/todo/domain/usecases/toggle_todo.dart';\r\nimport 'package:get_it/get_it.dart';\r\n\r\nimport '../../features/todo/data/respositories/todo_repository_impl.dart';\r\n\r\nfinal GetIt locator = GetIt.instance;\r\n\r\nFuture<void> setupLocator() async {\r\n  _repositories();\r\n  _dataSources();\r\n  _useCases();\r\n}\r\n\r\nvoid _repositories() {\r\n  locator.registerLazySingleton<TodoRepositoryInternal>(\r\n      () => TodoRepositoryImpl(dataSource: locator<TodoDataSource>()));\r\n  locator.registerLazySingleton<TodoRepository>(\r\n      () => locator<TodoRepositoryInternal>());\r\n  locator.registerLazySingleton<LoginRepositoryInternal>(\r\n      () => LoginRepositoryImpl(dataSource: locator<LoginDataSource>()));\r\n  locator.registerLazySingleton<LoginRepository>(\r\n      () => locator<LoginRepositoryInternal>());\r\n}\r\n\r\nvoid _dataSources() {\r\n  locator.registerLazySingleton<TodoDataSource>(() => TodoDataSourceImpl());\r\n  locator.registerLazySingleton<LoginDataSource>(() => LoginDataSourceImpl());\r\n}\r\n\r\nvoid _useCases() {\r\n  /// Todo Use Cases\r\n  locator.registerLazySingleton(\r\n      () => AddTodoUseCase(repository: locator<TodoRepositoryInternal>()));\r\n  locator.registerLazySingleton(\r\n      () => GetTodoUseCase(repository: locator<TodoRepositoryInternal>()));\r\n  locator.registerLazySingleton(\r\n      () => DeleteTodoUseCase(repository: locator<TodoRepositoryInternal>()));\r\n  locator.registerLazySingleton(\r\n      () => ToggleTodoUseCase(repository: locator<TodoRepositoryInternal>()));\r\n\r\n  /// Login Use Cases\r\n  locator.registerLazySingleton(\r\n      () => LoginUseCase(repository: locator<LoginRepositoryInternal>()));\r\n  locator.registerLazySingleton(\r\n      () => GetProfileUseCase(repository: locator<LoginRepositoryInternal>()));\r\n}\r\n",
+      "info": {
+        "size": 2751,
+        "last_modified": "2025-08-25T18:25:03.1062236",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "core\\utils\\app_colors.dart",
+      "content": "import 'package:flutter/material.dart';\r\n\r\nclass AppColors {\r\n  static final todoColors = [\r\n    Colors.pink.shade100,\r\n    Colors.blue.shade100,\r\n    Colors.green.shade100,\r\n    Colors.amber.shade100,\r\n    Colors.deepPurple.shade100,\r\n    Colors.cyan.shade100,\r\n  ];\r\n}\r\n",
+      "info": {
+        "size": 272,
+        "last_modified": "2025-08-25T18:25:03.1252201",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "core\\utils\\app_routes.dart",
+      "content": "class AppRoutes {\r\n  static String appList = '/appList';\r\n  static String todoScreen = '/todoScreen';\r\n  static String loginScreen = '/loginScreen';\r\n}\r\n",
+      "info": {
+        "size": 153,
+        "last_modified": "2025-08-25T18:25:03.1352235",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "core\\utils\\assets.dart",
+      "content": "class AssetConstants {\r\n  static String backgroundImage = 'assets/images/scaffold_bg.png';\r\n}\r\n",
+      "info": {
+        "size": 95,
+        "last_modified": "2025-08-25T18:25:03.1482245",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "core\\utils\\constants.dart",
+      "content": "",
+      "info": {
+        "size": 0,
+        "last_modified": "2025-08-25T18:25:03.1662255",
+        "mime_type": "application/octet-stream",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "features\\login\\data\\datasources\\login_data_source.dart",
+      "content": "import 'package:clean_architecture_practice/core/errors/error_handler.dart';\r\nimport 'package:clean_architecture_practice/core/errors/failures.dart';\r\nimport 'package:clean_architecture_practice/core/services/api_service.dart';\r\nimport 'package:clean_architecture_practice/features/login/data/models/user_model.dart';\r\nimport 'package:dartz/dartz.dart';\r\n\r\nimport '../../../../core/params/login_params.dart';\r\n\r\nabstract class LoginDataSource {\r\n  Future<Either<Failure, String>> login({required LoginParams login});\r\n\r\n  Future<Either<Failure, UserModel>> getProfile({required String token});\r\n}\r\n\r\nclass LoginDataSourceImpl extends LoginDataSource {\r\n  final apiService = ApiService();\r\n\r\n  @override\r\n  Future<Either<Failure, UserModel>> getProfile({required String token}) {\r\n    return handleNetworkError(() async {\r\n      final response = await apiService.get(\r\n        'https://backend.mycareertoolbox.com/api/user/my-profile',\r\n        queryParams: {\r\n          'Authorization': 'Bearer $token',\r\n          'Accept': 'application/json',\r\n        },\r\n      );\r\n      print('Success ${response.data}');\r\n      final UserModel user = UserModel.fromJson(response.data['data']);\r\n      print('USERR ${user.email}');\r\n      return user;\r\n    });\r\n  }\r\n\r\n  @override\r\n  Future<Either<Failure, String>> login({required LoginParams login}) async {\r\n    return handleNetworkError(() async {\r\n      final response = await apiService.post(\r\n          'https://backend.mycareertoolbox.com/api/auth/login',\r\n          data: {'email': login.email, 'password': login.password});\r\n      if (response.statusCode == 200) {\r\n        print('Success login');\r\n      } else {\r\n        print('Fail login');\r\n      }\r\n      return response.data['token'];\r\n    });\r\n  }\r\n}\r\n",
+      "info": {
+        "size": 1756,
+        "last_modified": "2025-08-25T18:25:03.2093164",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "features\\login\\data\\models\\user_model.dart",
+      "content": "// To parse this JSON data, do\r\n//\r\n//     final userModel = userModelFromJson(jsonString);\r\n\r\nimport 'dart:convert';\r\n\r\nimport 'package:clean_architecture_practice/features/login/domain/entities/user_entity.dart';\r\n\r\nUserModel userModelFromJson(String str) => UserModel.fromJson(json.decode(str));\r\n\r\nString userModelToJson(UserModel data) => json.encode(data.toJson());\r\n\r\nclass UserModel extends UserEntity {\r\n  UserModel({\r\n    String? id,\r\n    String? name,\r\n    String? email,\r\n    String? phone,\r\n    String? profileImg,\r\n    String? state,\r\n    String? city,\r\n    String? address,\r\n    bool? isProfileCompleted,\r\n    bool? isSubscriptionPaid,\r\n    bool? isRegistrationQuestionCompleted,\r\n    String? currentSubscriptionPlan,\r\n  }) : super(\r\n            id: id ?? '',\r\n            name: name ?? '',\r\n            email: email ?? '',\r\n            phone: phone ?? '',\r\n            profileImg: profileImg ?? '',\r\n            state: state ?? '',\r\n            city: city ?? '',\r\n            address: address ?? '',\r\n            isProfileCompleted: isProfileCompleted ?? false,\r\n            isSubscriptionPaid: isSubscriptionPaid ?? false,\r\n            isRegistrationQuestionCompleted:\r\n                isRegistrationQuestionCompleted ?? false,\r\n            currentSubscriptionPlan: currentSubscriptionPlan ?? '');\r\n\r\n  @override\r\n  UserModel copyWith({\r\n    String? id,\r\n    String? name,\r\n    String? email,\r\n    String? phone,\r\n    String? profileImg,\r\n    String? state,\r\n    String? city,\r\n    String? address,\r\n    bool? isProfileCompleted,\r\n    bool? isSubscriptionPaid,\r\n    bool? isRegistrationQuestionCompleted,\r\n    String? currentSubscriptionPlan,\r\n  }) =>\r\n      UserModel(\r\n        id: id ?? this.id,\r\n        name: name ?? this.name,\r\n        email: email ?? this.email,\r\n        phone: phone ?? this.phone,\r\n        profileImg: profileImg ?? this.profileImg,\r\n        state: state ?? this.state,\r\n        city: city ?? this.city,\r\n        address: address ?? this.address,\r\n        isProfileCompleted: isProfileCompleted ?? this.isProfileCompleted,\r\n        isSubscriptionPaid: isSubscriptionPaid ?? this.isSubscriptionPaid,\r\n        isRegistrationQuestionCompleted: isRegistrationQuestionCompleted ??\r\n            this.isRegistrationQuestionCompleted,\r\n        currentSubscriptionPlan:\r\n            currentSubscriptionPlan ?? this.currentSubscriptionPlan,\r\n      );\r\n\r\n  factory UserModel.fromJson(Map<String, dynamic> json) => UserModel(\r\n        id: json[\"_id\"],\r\n        name: json[\"name\"],\r\n        email: json[\"email\"],\r\n        phone: json[\"phone\"],\r\n        profileImg: json[\"profile_img\"],\r\n        state: json[\"state\"],\r\n        city: json[\"city\"],\r\n        address: json[\"address\"],\r\n        isProfileCompleted: json[\"is_profile_completed\"],\r\n        isSubscriptionPaid: json[\"is_subscription_paid\"],\r\n        isRegistrationQuestionCompleted:\r\n            json[\"is_registration_question_completed\"],\r\n        currentSubscriptionPlan: json[\"current_subscription_plan\"],\r\n      );\r\n\r\n  Map<String, dynamic> toJson() => {\r\n        \"_id\": id,\r\n        \"name\": name,\r\n        \"email\": email,\r\n        \"phone\": phone,\r\n        \"profile_img\": profileImg,\r\n        \"state\": state,\r\n        \"city\": city,\r\n        \"address\": address,\r\n        \"is_profile_completed\": isProfileCompleted,\r\n        \"is_subscription_paid\": isSubscriptionPaid,\r\n        \"is_registration_question_completed\": isRegistrationQuestionCompleted,\r\n        \"current_subscription_plan\": currentSubscriptionPlan,\r\n      };\r\n}\r\n\r\n// import 'package:clean_architecture_practice/features/login/domain/entities/user_entity.dart';\r\n//\r\n// class UserModel extends UserEntity {\r\n//   UserModel({\r\n//     String? id,\r\n//     String? name,\r\n//     String? email,\r\n//     String? phone,\r\n//     String? profileImg,\r\n//     String? state,\r\n//     String? city,\r\n//     String? address,\r\n//     bool? isProfileCompleted,\r\n//     bool? isSubscriptionPaid,\r\n//     bool? isRegistrationQuestionCompleted,\r\n//     String? currentSubscriptionPlan,\r\n//   }) : super(\r\n//             id: id ?? '',\r\n//             name: name ?? '',\r\n//             email: email ?? '',\r\n//             phone: phone ?? '',\r\n//             profileImg: profileImg ?? '',\r\n//             state: state ?? '',\r\n//             city: city ?? '',\r\n//             address: address ?? '',\r\n//             isProfileCompleted: isProfileCompleted ?? false,\r\n//             isSubscriptionPaid: isSubscriptionPaid ?? false,\r\n//             isRegistrationQuestionCompleted:\r\n//                 isRegistrationQuestionCompleted ?? false,\r\n//             currentSubscriptionPlan: currentSubscriptionPlan ?? '');\r\n//\r\n//   @override\r\n//   UserModel copyWith({\r\n//     String? id,\r\n//     String? name,\r\n//     String? email,\r\n//     String? phone,\r\n//     String? profileImg,\r\n//     String? state,\r\n//     String? city,\r\n//     String? address,\r\n//     bool? isProfileCompleted,\r\n//     bool? isSubscriptionPaid,\r\n//     bool? isRegistrationQuestionCompleted,\r\n//     String? currentSubscriptionPlan,\r\n//   }) =>\r\n//       UserModel(\r\n//         id: id ?? this.id,\r\n//         name: name ?? this.name,\r\n//         email: email ?? this.email,\r\n//         phone: phone ?? this.phone,\r\n//         profileImg: profileImg ?? this.profileImg,\r\n//         state: state ?? this.state,\r\n//         city: city ?? this.city,\r\n//         address: address ?? this.address,\r\n//         isProfileCompleted: isProfileCompleted ?? this.isProfileCompleted,\r\n//         isSubscriptionPaid: isSubscriptionPaid ?? this.isSubscriptionPaid,\r\n//         isRegistrationQuestionCompleted: isRegistrationQuestionCompleted ??\r\n//             this.isRegistrationQuestionCompleted,\r\n//         currentSubscriptionPlan:\r\n//             currentSubscriptionPlan ?? this.currentSubscriptionPlan,\r\n//       );\r\n//\r\n//   factory UserModel.fromJson(Map<String, dynamic> json) => UserModel(\r\n//         id: json['id'] as String?,\r\n//         name: json['name'] as String?,\r\n//         email: json['email'] as String?,\r\n//         phone: json['phone'] as String?,\r\n//         profileImg: json['profileImg'] as String?,\r\n//         state: json['state'] as String?,\r\n//         city: json['city'] as String?,\r\n//         address: json['address'] as String?,\r\n//         isProfileCompleted: json['isProfileCompleted'] as bool?,\r\n//         isSubscriptionPaid: json['isSubscriptionPaid'] as bool?,\r\n//         isRegistrationQuestionCompleted:\r\n//             json['isRegistrationQuestionCompleted'] as bool?,\r\n//         currentSubscriptionPlan: json['currentSubscriptionPlan'] as String?,\r\n//       );\r\n// }\r\n",
+      "info": {
+        "size": 6598,
+        "last_modified": "2025-08-25T18:25:03.2314113",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "features\\login\\data\\repositories\\login_repository_impl.dart",
+      "content": "import 'package:clean_architecture_practice/features/login/data/datasources/login_data_source.dart';\r\nimport 'package:clean_architecture_practice/features/login/domain/entities/user_entity.dart';\r\nimport 'package:clean_architecture_practice/features/login/domain/repositories/login_repository.dart';\r\nimport 'package:dartz/dartz.dart';\r\n\r\nimport '../../../../core/errors/failures.dart';\r\nimport '../../../../core/params/login_params.dart';\r\n\r\nabstract class LoginRepositoryInternal extends LoginRepository {}\r\n\r\nclass LoginRepositoryImpl extends LoginRepositoryInternal {\r\n  final LoginDataSource dataSource;\r\n\r\n  LoginRepositoryImpl({required this.dataSource});\r\n\r\n  @override\r\n  Future<Either<Failure, String>> login(\r\n      {required LoginParams loginParams}) async {\r\n    final response = await dataSource.login(login: loginParams);\r\n    return response.fold(\r\n        (left) => Left(ServerFailure(errorMessage: left.errorMessage)),\r\n        (right) => Right(right));\r\n  }\r\n\r\n  @override\r\n  Future<Either<Failure, UserEntity>> getProfile(\r\n      {required String token}) async {\r\n    final response = await dataSource.getProfile(token: token);\r\n    return response.fold(\r\n        (left) => Left(ServerFailure(errorMessage: left.errorMessage)),\r\n        (right) => Right(right));\r\n  }\r\n}\r\n",
+      "info": {
+        "size": 1292,
+        "last_modified": "2025-08-25T18:25:03.2505146",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "features\\login\\domain\\entities\\user_entity.dart",
+      "content": "class UserEntity {\r\n  final String id;\r\n  final String name;\r\n  final String email;\r\n  final String phone;\r\n  final String profileImg;\r\n  final String state;\r\n  final String city;\r\n  final String address;\r\n  final bool isProfileCompleted;\r\n  final bool isSubscriptionPaid;\r\n  final bool isRegistrationQuestionCompleted;\r\n  final String currentSubscriptionPlan;\r\n\r\n  UserEntity({\r\n    required this.id,\r\n    required this.name,\r\n    required this.email,\r\n    required this.phone,\r\n    required this.profileImg,\r\n    required this.state,\r\n    required this.city,\r\n    required this.address,\r\n    required this.isProfileCompleted,\r\n    required this.isSubscriptionPaid,\r\n    required this.isRegistrationQuestionCompleted,\r\n    required this.currentSubscriptionPlan,\r\n  });\r\n\r\n  UserEntity copyWith({\r\n    String? id,\r\n    String? name,\r\n    String? email,\r\n    String? phone,\r\n    String? profileImg,\r\n    String? state,\r\n    String? city,\r\n    String? address,\r\n    bool? isProfileCompleted,\r\n    bool? isSubscriptionPaid,\r\n    bool? isRegistrationQuestionCompleted,\r\n    String? currentSubscriptionPlan,\r\n  }) =>\r\n      UserEntity(\r\n        id: id ?? this.id,\r\n        name: name ?? this.name,\r\n        email: email ?? this.email,\r\n        phone: phone ?? this.phone,\r\n        profileImg: profileImg ?? this.profileImg,\r\n        state: state ?? this.state,\r\n        city: city ?? this.city,\r\n        address: address ?? this.address,\r\n        isProfileCompleted: isProfileCompleted ?? this.isProfileCompleted,\r\n        isSubscriptionPaid: isSubscriptionPaid ?? this.isSubscriptionPaid,\r\n        isRegistrationQuestionCompleted: isRegistrationQuestionCompleted ??\r\n            this.isRegistrationQuestionCompleted,\r\n        currentSubscriptionPlan:\r\n            currentSubscriptionPlan ?? this.currentSubscriptionPlan,\r\n      );\r\n}\r\n",
+      "info": {
+        "size": 1831,
+        "last_modified": "2025-08-25T18:25:03.2835654",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "features\\login\\domain\\repositories\\login_repository.dart",
+      "content": "import 'package:clean_architecture_practice/core/errors/failures.dart';\r\nimport 'package:clean_architecture_practice/core/params/login_params.dart';\r\nimport 'package:clean_architecture_practice/features/login/domain/entities/user_entity.dart';\r\nimport 'package:dartz/dartz.dart';\r\n\r\nabstract class LoginRepository {\r\n  Future<Either<Failure, String>> login({required LoginParams loginParams});\r\n  Future<Either<Failure, UserEntity>> getProfile({required String token});\r\n}\r\n",
+      "info": {
+        "size": 474,
+        "last_modified": "2025-08-25T18:25:03.3075649",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "features\\login\\domain\\usecases\\get_profile.dart",
+      "content": "import 'package:clean_architecture_practice/core/errors/failures.dart';\r\nimport 'package:clean_architecture_practice/features/login/domain/entities/user_entity.dart';\r\nimport 'package:clean_architecture_practice/features/login/domain/repositories/login_repository.dart';\r\nimport 'package:dartz/dartz.dart';\r\n\r\nclass GetProfileUseCase {\r\n  final LoginRepository repository;\r\n\r\n  GetProfileUseCase({required this.repository});\r\n\r\n  Future<Either<Failure, UserEntity>> call(String token) =>\r\n      repository.getProfile(token: token);\r\n}\r\n",
+      "info": {
+        "size": 536,
+        "last_modified": "2025-08-25T18:25:03.3296161",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "features\\login\\domain\\usecases\\login.dart",
+      "content": "import 'package:clean_architecture_practice/core/errors/failures.dart';\r\nimport 'package:clean_architecture_practice/core/params/login_params.dart';\r\nimport 'package:clean_architecture_practice/features/login/domain/repositories/login_repository.dart';\r\nimport 'package:dartz/dartz.dart';\r\n\r\nclass LoginUseCase {\r\n  final LoginRepository repository;\r\n\r\n  LoginUseCase({required this.repository});\r\n\r\n  Future<Either<Failure, String>> call(LoginParams loginParams) =>\r\n      repository.login(loginParams: loginParams);\r\n}\r\n",
+      "info": {
+        "size": 522,
+        "last_modified": "2025-08-25T18:25:03.3416161",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "features\\login\\presentation\\bloc\\login_bloc.dart",
+      "content": "import 'package:clean_architecture_practice/features/login/domain/usecases/get_profile.dart';\r\nimport 'package:clean_architecture_practice/features/login/domain/usecases/login.dart';\r\nimport 'package:clean_architecture_practice/features/login/presentation/bloc/login_event.dart';\r\nimport 'package:flutter_bloc/flutter_bloc.dart';\r\n\r\nimport 'login_state.dart';\r\n\r\nclass LoginBloc extends Bloc<LoginEvent, LoginState> {\r\n  final LoginUseCase loginUseCase;\r\n  final GetProfileUseCase getProfileUseCase;\r\n\r\n  LoginBloc({required this.loginUseCase, required this.getProfileUseCase})\r\n      : super(LoginInitial()) {\r\n    on<OnLogin>(_onLogin);\r\n    on<OnGetProfile>(_onGetProfile);\r\n  }\r\n\r\n  Future<void> _onLogin(OnLogin event, Emitter emit) async {\r\n    emit(LoginLoading());\r\n    final loginParams = event.loginParams;\r\n    final result = await loginUseCase.call(loginParams);\r\n\r\n    result.fold((failure) => emit(LoginError(message: failure.errorMessage)),\r\n        (success) => emit(LoginSuccess(token: success)));\r\n  }\r\n\r\n  Future<void> _onGetProfile(OnGetProfile event, Emitter emit) async {\r\n    emit(LoginLoading());\r\n    final token = event.token;\r\n    final result = await getProfileUseCase.call(token);\r\n    result.fold((failure) => emit(LoginError(message: failure.errorMessage)),\r\n        (user) => emit(GetProfile(userEntity: user)));\r\n  }\r\n}\r\n",
+      "info": {
+        "size": 1354,
+        "last_modified": "2025-08-25T18:25:03.3746198",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "features\\login\\presentation\\bloc\\login_event.dart",
+      "content": "import 'package:clean_architecture_practice/core/params/login_params.dart';\r\n\r\nabstract class LoginEvent {}\r\n\r\nclass OnLogin extends LoginEvent {\r\n  final LoginParams loginParams;\r\n\r\n  OnLogin({required this.loginParams});\r\n}\r\n\r\nclass OnGetProfile extends LoginEvent {\r\n  final String token;\r\n\r\n  OnGetProfile({required this.token});\r\n}\r\n",
+      "info": {
+        "size": 338,
+        "last_modified": "2025-08-25T18:25:03.3886351",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "features\\login\\presentation\\bloc\\login_state.dart",
+      "content": "import 'package:clean_architecture_practice/features/login/domain/entities/user_entity.dart';\r\n\r\nabstract class LoginState {}\r\n\r\nclass LoginInitial extends LoginState {}\r\n\r\nclass LoginLoading extends LoginState {}\r\n\r\nclass LoginSuccess extends LoginState {\r\n  final String token;\r\n\r\n  LoginSuccess({required this.token});\r\n}\r\n\r\nclass GetProfile extends LoginState {\r\n  final UserEntity userEntity;\r\n\r\n  GetProfile({required this.userEntity});\r\n}\r\n\r\nclass LoginError extends LoginState {\r\n  final String message;\r\n\r\n  LoginError({required this.message});\r\n}\r\n",
+      "info": {
+        "size": 558,
+        "last_modified": "2025-08-25T18:25:03.4046174",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "features\\login\\presentation\\screens\\login.dart",
+      "content": "import 'package:clean_architecture_practice/core/params/login_params.dart';\r\nimport 'package:clean_architecture_practice/features/login/domain/entities/user_entity.dart';\r\nimport 'package:clean_architecture_practice/features/login/presentation/bloc/login_bloc.dart';\r\nimport 'package:clean_architecture_practice/features/login/presentation/bloc/login_event.dart';\r\nimport 'package:clean_architecture_practice/features/login/presentation/bloc/login_state.dart';\r\nimport 'package:flutter/material.dart';\r\nimport 'package:flutter_bloc/flutter_bloc.dart';\r\n\r\nclass LoginScreen extends StatefulWidget {\r\n  const LoginScreen({super.key});\r\n\r\n  @override\r\n  State<LoginScreen> createState() => _LoginScreenState();\r\n}\r\n\r\nclass _LoginScreenState extends State<LoginScreen> {\r\n  final _formKey = GlobalKey<FormState>();\r\n  final TextEditingController _emailController =\r\n      TextEditingController(text: 'newuser@yopmail.com');\r\n  final TextEditingController _passwordController =\r\n      TextEditingController(text: 'Abcd@1234');\r\n  bool _obscurePassword = true;\r\n\r\n  void _submit() {\r\n    if (_formKey.currentState!.validate()) {\r\n      final email = _emailController.text.trim();\r\n      final password = _passwordController.text.trim();\r\n      context.read<LoginBloc>().add(\r\n          OnLogin(loginParams: LoginParams(email: email, password: password)));\r\n      print('Email: $email\\nPassword: $password');\r\n    }\r\n  }\r\n\r\n  InputDecoration _inputDecoration(String label, IconData icon) {\r\n    return InputDecoration(\r\n      labelText: label,\r\n      prefixIcon: Icon(icon, color: Colors.deepPurple),\r\n      filled: true,\r\n      fillColor: Colors.deepPurple.shade50,\r\n      focusedBorder: OutlineInputBorder(\r\n        borderSide: const BorderSide(color: Colors.deepPurple, width: 2),\r\n        borderRadius: BorderRadius.circular(16),\r\n      ),\r\n      enabledBorder: OutlineInputBorder(\r\n        borderSide: const BorderSide(color: Colors.deepPurpleAccent),\r\n        borderRadius: BorderRadius.circular(16),\r\n      ),\r\n    );\r\n  }\r\n\r\n  @override\r\n  Widget build(BuildContext context) {\r\n    return Scaffold(\r\n      backgroundColor: Colors.purple.shade50,\r\n      body: BlocBuilder<LoginBloc, LoginState>(\r\n        builder: (context, state) {\r\n          bool loading = false;\r\n          UserEntity user;\r\n          String message = 'Message';\r\n          if (state is LoginLoading) {\r\n            loading = true;\r\n          } else if (state is LoginError) {\r\n            message = state.message;\r\n            loading = false;\r\n          } else if (state is LoginSuccess) {\r\n            loading = false;\r\n            context.read<LoginBloc>().add(OnGetProfile(token: state.token));\r\n          } else if (state is GetProfile) {\r\n            print('Success');\r\n          }\r\n          return Center(\r\n            child: SingleChildScrollView(\r\n              padding: const EdgeInsets.symmetric(horizontal: 24),\r\n              child: Form(\r\n                key: _formKey,\r\n                child: Column(\r\n                  children: [\r\n                    const Text(\r\n                      'Welcome Back!',\r\n                      style: TextStyle(\r\n                        fontSize: 28,\r\n                        fontWeight: FontWeight.bold,\r\n                        color: Colors.deepPurple,\r\n                      ),\r\n                    ),\r\n                    const SizedBox(height: 16),\r\n                    Container(\r\n                      padding: const EdgeInsets.all(20),\r\n                      decoration: BoxDecoration(\r\n                        color: Colors.white,\r\n                        boxShadow: [\r\n                          BoxShadow(\r\n                            color: Colors.purple.shade100,\r\n                            blurRadius: 10,\r\n                            spreadRadius: 2,\r\n                          )\r\n                        ],\r\n                        borderRadius: BorderRadius.circular(20),\r\n                      ),\r\n                      child: Column(\r\n                        children: [\r\n                          // Email Field\r\n                          TextFormField(\r\n                            controller: _emailController,\r\n                            decoration: _inputDecoration('Email', Icons.email),\r\n                            keyboardType: TextInputType.emailAddress,\r\n                            validator: (value) {\r\n                              if (value == null || value.isEmpty) {\r\n                                return 'Please enter your email';\r\n                              }\r\n                              if (!RegExp(r'^[^@]+@[^@]+\\.[^@]+')\r\n                                  .hasMatch(value)) {\r\n                                return 'Enter a valid email';\r\n                              }\r\n                              return null;\r\n                            },\r\n                          ),\r\n                          const SizedBox(height: 16),\r\n\r\n                          // Password Field\r\n                          TextFormField(\r\n                            controller: _passwordController,\r\n                            obscureText: _obscurePassword,\r\n                            decoration: _inputDecoration(\r\n                              'Password',\r\n                              Icons.lock,\r\n                            ).copyWith(\r\n                              suffixIcon: IconButton(\r\n                                icon: Icon(\r\n                                  _obscurePassword\r\n                                      ? Icons.visibility_off\r\n                                      : Icons.visibility,\r\n                                  color: Colors.deepPurple,\r\n                                ),\r\n                                onPressed: () {\r\n                                  setState(() {\r\n                                    _obscurePassword = !_obscurePassword;\r\n                                  });\r\n                                },\r\n                              ),\r\n                            ),\r\n                            validator: (value) {\r\n                              if (value == null || value.isEmpty) {\r\n                                return 'Please enter your password';\r\n                              }\r\n                              if (value.length < 6) {\r\n                                return 'Password must be at least 6 characters';\r\n                              }\r\n                              return null;\r\n                            },\r\n                          ),\r\n                          const SizedBox(height: 24),\r\n\r\n                          // Login Button\r\n                          loading\r\n                              ? const Center(\r\n                                  child: CircularProgressIndicator(),\r\n                                )\r\n                              : SizedBox(\r\n                                  width: double.infinity,\r\n                                  child: ElevatedButton(\r\n                                    onPressed: _submit,\r\n                                    style: ElevatedButton.styleFrom(\r\n                                      padding: const EdgeInsets.symmetric(\r\n                                          vertical: 16),\r\n                                      shape: RoundedRectangleBorder(\r\n                                        borderRadius: BorderRadius.circular(14),\r\n                                      ),\r\n                                      backgroundColor: Colors.deepPurple,\r\n                                    ),\r\n                                    child: const Text(\r\n                                      'Login',\r\n                                      style: TextStyle(\r\n                                        fontSize: 16,\r\n                                        color: Colors.white,\r\n                                        fontWeight: FontWeight.bold,\r\n                                      ),\r\n                                    ),\r\n                                  ),\r\n                                ),\r\n                        ],\r\n                      ),\r\n                    ),\r\n                    const SizedBox(height: 20),\r\n                    // Optional Footer\r\n                    if (state is GetProfile)\r\n                      Text(\r\n                        'User ${state.userEntity.phone}',\r\n                        style: const TextStyle(\r\n                          color: Colors.deepPurpleAccent,\r\n                          fontWeight: FontWeight.w500,\r\n                        ),\r\n                      ),\r\n                    TextButton(\r\n                      onPressed: () {},\r\n                      child: const Text(\r\n                        'Forgot your password?',\r\n                        style: TextStyle(\r\n                          color: Colors.deepPurpleAccent,\r\n                          fontWeight: FontWeight.w500,\r\n                        ),\r\n                      ),\r\n                    )\r\n                  ],\r\n                ),\r\n              ),\r\n            ),\r\n          );\r\n        },\r\n      ),\r\n    );\r\n  }\r\n}\r\n",
+      "info": {
+        "size": 9056,
+        "last_modified": "2025-08-25T18:25:03.440621",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "features\\todo\\data\\datasources\\todo_data_source.dart",
+      "content": "import 'package:clean_architecture_practice/core/errors/error_handler.dart';\r\nimport 'package:clean_architecture_practice/core/params/todo_params.dart';\r\nimport 'package:clean_architecture_practice/features/todo/data/models/todo_model.dart';\r\nimport 'package:dartz/dartz.dart';\r\n\r\nimport '../../../../core/errors/failures.dart';\r\n\r\nabstract class TodoDataSource {\r\n  Future<Either<Failure, List<TodoModel>>> getTodos();\r\n\r\n  Future<Either<Failure, List<TodoModel>>> addTodo(\r\n      {required TodoParams params});\r\n\r\n  Future<Either<Failure, List<TodoModel>>> deleteTodo(String id);\r\n\r\n  Future<Either<Failure, List<TodoModel>>> toggleTodo(String id);\r\n}\r\n\r\nclass TodoDataSourceImpl implements TodoDataSource {\r\n  final List<TodoModel> _todos = [];\r\n\r\n  @override\r\n  Future<Either<Failure, List<TodoModel>>> getTodos() {\r\n    return handleNetworkError(() async {\r\n      return _todos;\r\n    });\r\n  }\r\n\r\n  @override\r\n  Future<Either<Failure, List<TodoModel>>> addTodo(\r\n      {required TodoParams params}) async {\r\n    return handleNetworkError(() async {\r\n      final todo = TodoModel(\r\n          id: DateTime.now().microsecondsSinceEpoch.toString(),\r\n          title: params.title,\r\n          isDone: params.isDone);\r\n      _todos.add(todo);\r\n      return _todos;\r\n    });\r\n  }\r\n\r\n  @override\r\n  Future<Either<Failure, List<TodoModel>>> deleteTodo(String id) async {\r\n    return handleNetworkError(() async {\r\n      _todos.removeWhere((todo) => todo.id == id);\r\n      return _todos;\r\n    });\r\n  }\r\n\r\n  @override\r\n  Future<Either<Failure, List<TodoModel>>> toggleTodo(String id) async {\r\n    return handleNetworkError(() async {\r\n      final index = _todos.indexWhere((todo) => todo.id == id);\r\n      if (index == -1) throw Exception('Todo not Found');\r\n\r\n      final updatedTodo = _todos[index].copyWith(isDone: !_todos[index].isDone);\r\n      _todos[index] = updatedTodo; // <- Important step\r\n\r\n      return _todos;\r\n    });\r\n  }\r\n}\r\n",
+      "info": {
+        "size": 1934,
+        "last_modified": "2025-08-25T18:25:03.5326213",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "features\\todo\\data\\models\\todo_model.dart",
+      "content": "import '../../domain/entities/todo_entity.dart';\r\n\r\nclass TodoModel extends TodoEntity {\r\n  TodoModel({\r\n    String? id,\r\n    String? title,\r\n    bool? isDone,\r\n  }) : super(id: id ?? '', title: title ?? '', isDone: isDone ?? false);\r\n\r\n  @override\r\n  TodoModel copyWith({\r\n    String? id,\r\n    String? title,\r\n    bool? isDone,\r\n  }) {\r\n    return TodoModel(\r\n      id: id ?? this.id,\r\n      title: title ?? this.title,\r\n      isDone: isDone ?? this.isDone,\r\n    );\r\n  }\r\n}\r\n",
+      "info": {
+        "size": 476,
+        "last_modified": "2025-08-25T18:25:03.5596165",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "features\\todo\\data\\respositories\\todo_repository_impl.dart",
+      "content": "import 'package:clean_architecture_practice/features/todo/data/datasources/todo_data_source.dart';\r\nimport 'package:clean_architecture_practice/features/todo/domain/respositories/todo_repository.dart';\r\nimport 'package:dartz/dartz.dart';\r\n\r\nimport '../../../../core/errors/failures.dart';\r\nimport '../../../../core/params/todo_params.dart';\r\nimport '../../domain/entities/todo_entity.dart';\r\n\r\nabstract class TodoRepositoryInternal implements TodoRepository {}\r\n\r\nclass TodoRepositoryImpl implements TodoRepositoryInternal {\r\n  final TodoDataSource dataSource;\r\n\r\n  TodoRepositoryImpl({required this.dataSource});\r\n\r\n  @override\r\n  Future<Either<Failure, List<TodoEntity>>> getTodos() async {\r\n    final response = await dataSource.getTodos();\r\n    return response.fold(\r\n      (left) => Left(ServerFailure(errorMessage: left.errorMessage)),\r\n      (right) => Right(right),\r\n    );\r\n  }\r\n\r\n  @override\r\n  Future<Either<Failure, List<TodoEntity>>> addTodo(\r\n      {required TodoParams params}) async {\r\n    final response = await dataSource.addTodo(params: params);\r\n    return response.fold(\r\n      (left) => Left(ServerFailure(errorMessage: left.errorMessage)),\r\n      (right) => Right(right),\r\n    );\r\n  }\r\n\r\n  @override\r\n  Future<Either<Failure, List<TodoEntity>>> deleteTodo(String id) async {\r\n    final response = await dataSource.deleteTodo(id);\r\n    return response.fold(\r\n      (left) => Left(ServerFailure(errorMessage: left.errorMessage)),\r\n      (right) => Right(right),\r\n    );\r\n  }\r\n\r\n  @override\r\n  Future<Either<Failure, List<TodoEntity>>> toggleTodo(String id) async {\r\n    final response = await dataSource.toggleTodo(id);\r\n    return response.fold(\r\n      (left) => Left(ServerFailure(errorMessage: left.errorMessage)),\r\n      (right) => Right(right),\r\n    );\r\n  }\r\n}\r\n",
+      "info": {
+        "size": 1788,
+        "last_modified": "2025-08-25T18:25:03.5886176",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "features\\todo\\domain\\entities\\todo_entity.dart",
+      "content": "class TodoEntity {\r\n  final String id;\r\n  final String title;\r\n  final bool isDone;\r\n\r\n  const TodoEntity({\r\n    required this.id,\r\n    required this.title,\r\n    required this.isDone,\r\n  });\r\n\r\n  TodoEntity copyWith({\r\n    String? id,\r\n    String? title,\r\n    bool? isDone,\r\n  }) {\r\n    return TodoEntity(\r\n      id: id ?? this.id,\r\n      title: title ?? this.title,\r\n      isDone: isDone ?? this.isDone,\r\n    );\r\n  }\r\n}\r\n",
+      "info": {
+        "size": 422,
+        "last_modified": "2025-08-25T18:25:03.6156168",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "features\\todo\\domain\\respositories\\todo_repository.dart",
+      "content": "import 'package:clean_architecture_practice/core/errors/failures.dart';\r\nimport 'package:clean_architecture_practice/core/params/todo_params.dart';\r\nimport 'package:clean_architecture_practice/features/todo/domain/entities/todo_entity.dart';\r\nimport 'package:dartz/dartz.dart';\r\n\r\nabstract class TodoRepository {\r\n  Future<Either<Failure, List<TodoEntity>>> getTodos();\r\n\r\n  Future<Either<Failure, List<TodoEntity>>> addTodo(\r\n      {required TodoParams params});\r\n\r\n  Future<Either<Failure, List<TodoEntity>>> toggleTodo(String id);\r\n\r\n  Future<Either<Failure, List<TodoEntity>>> deleteTodo(String id);\r\n}\r\n",
+      "info": {
+        "size": 608,
+        "last_modified": "2025-08-25T18:25:03.6346168",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "features\\todo\\domain\\usecases\\add_todo.dart",
+      "content": "import 'package:clean_architecture_practice/core/params/todo_params.dart';\r\nimport 'package:clean_architecture_practice/features/todo/domain/entities/todo_entity.dart';\r\nimport 'package:clean_architecture_practice/features/todo/domain/respositories/todo_repository.dart';\r\nimport 'package:dartz/dartz.dart';\r\n\r\nimport '../../../../core/errors/failures.dart';\r\n\r\nclass AddTodoUseCase {\r\n  final TodoRepository repository;\r\n\r\n  AddTodoUseCase({required this.repository});\r\n\r\n  Future<Either<Failure, List<TodoEntity>>> call(TodoParams params) async {\r\n    return repository.addTodo(params: params);\r\n  }\r\n}\r\n",
+      "info": {
+        "size": 606,
+        "last_modified": "2025-08-25T18:25:03.6496158",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "features\\todo\\domain\\usecases\\delete_todo.dart",
+      "content": "import 'package:clean_architecture_practice/core/errors/failures.dart';\r\nimport 'package:clean_architecture_practice/features/todo/domain/respositories/todo_repository.dart';\r\nimport 'package:dartz/dartz.dart';\r\n\r\nimport '../entities/todo_entity.dart';\r\n\r\nclass DeleteTodoUseCase {\r\n  final TodoRepository repository;\r\n\r\n  DeleteTodoUseCase({required this.repository});\r\n\r\n  Future<Either<Failure, List<TodoEntity>>> call(String id) async {\r\n    return repository.deleteTodo(id);\r\n  }\r\n}\r\n",
+      "info": {
+        "size": 489,
+        "last_modified": "2025-08-25T18:25:03.659617",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "features\\todo\\domain\\usecases\\get_todo.dart",
+      "content": "import 'package:clean_architecture_practice/features/todo/domain/entities/todo_entity.dart';\r\nimport 'package:clean_architecture_practice/features/todo/domain/respositories/todo_repository.dart';\r\nimport 'package:dartz/dartz.dart';\r\n\r\nimport '../../../../core/errors/failures.dart';\r\n\r\nclass GetTodoUseCase {\r\n  final TodoRepository repository;\r\n\r\n  GetTodoUseCase({required this.repository});\r\n\r\n  Future<Either<Failure, List<TodoEntity>>> call() async {\r\n    return repository.getTodos();\r\n  }\r\n}\r\n",
+      "info": {
+        "size": 500,
+        "last_modified": "2025-08-25T18:25:03.6716181",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "features\\todo\\domain\\usecases\\toggle_todo.dart",
+      "content": "import 'package:clean_architecture_practice/features/todo/domain/entities/todo_entity.dart';\r\nimport 'package:clean_architecture_practice/features/todo/domain/respositories/todo_repository.dart';\r\nimport 'package:dartz/dartz.dart';\r\n\r\nimport '../../../../core/errors/failures.dart';\r\n\r\nclass ToggleTodoUseCase {\r\n  final TodoRepository repository;\r\n\r\n  ToggleTodoUseCase({required this.repository});\r\n\r\n  Future<Either<Failure, List<TodoEntity>>> call(String id) async {\r\n    return repository.toggleTodo(id);\r\n  }\r\n}\r\n",
+      "info": {
+        "size": 519,
+        "last_modified": "2025-08-25T18:25:03.6826148",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "features\\todo\\presentation\\bloc\\todo_bloc.dart",
+      "content": "import 'package:clean_architecture_practice/features/todo/domain/usecases/add_todo.dart';\r\nimport 'package:clean_architecture_practice/features/todo/domain/usecases/delete_todo.dart';\r\nimport 'package:clean_architecture_practice/features/todo/domain/usecases/get_todo.dart';\r\nimport 'package:clean_architecture_practice/features/todo/domain/usecases/toggle_todo.dart';\r\nimport 'package:clean_architecture_practice/features/todo/presentation/bloc/todo_event.dart';\r\nimport 'package:clean_architecture_practice/features/todo/presentation/bloc/todo_state.dart';\r\nimport 'package:flutter_bloc/flutter_bloc.dart';\r\n\r\nclass TodoBloc extends Bloc<TodoEvent, TodoState> {\r\n  TodoBloc({\r\n    required this.getTodosUseCase,\r\n    required this.addTodoUseCase,\r\n    required this.deleteTodoUseCase,\r\n    required this.toggleTodoUseCase,\r\n  }) : super(TodoInitial()) {\r\n    on<LoadTodos>(_onLoadTodos);\r\n    on<AddTodoEvent>(_onAddTodo);\r\n    on<DeleteTodo>(_onDeleteTodo);\r\n    on<ToggleTodo>(_onToggleTodo);\r\n  }\r\n\r\n  final GetTodoUseCase getTodosUseCase;\r\n  final AddTodoUseCase addTodoUseCase;\r\n  final DeleteTodoUseCase deleteTodoUseCase;\r\n  final ToggleTodoUseCase toggleTodoUseCase;\r\n\r\n  // Event handler for LoadTodos\r\n  Future<void> _onLoadTodos(LoadTodos event, Emitter<TodoState> emit) async {\r\n    try {\r\n      emit(TodoLoading());\r\n\r\n      final result = await getTodosUseCase();\r\n\r\n      result.fold(\r\n        (failure) => emit(TodoError(failure.errorMessage)),\r\n        (todos) => emit(TodoLoaded(todos)),\r\n      );\r\n    } catch (e) {\r\n      emit(TodoError('Failed to load todos'));\r\n    }\r\n  }\r\n\r\n  // Event handler for AddTodo\r\n  Future<void> _onAddTodo(AddTodoEvent event, Emitter<TodoState> emit) async {\r\n    try {\r\n      final result = await addTodoUseCase(event.params);\r\n\r\n      result.fold(\r\n        (failure) => emit(TodoError(failure.errorMessage)),\r\n        (todos) {\r\n          // if (state is TodoLoaded) {\r\n          //   final updatedTodos =\r\n          //       List<TodoEntity>.from((state as TodoLoaded).todos)..add(todo);\r\n          emit(TodoLoaded(todos));\r\n          // }\r\n        },\r\n      );\r\n    } catch (e) {\r\n      emit(TodoError('Failed to add todo'));\r\n    }\r\n  }\r\n\r\n  // Event handler for DeleteTodo\r\n  Future<void> _onDeleteTodo(DeleteTodo event, Emitter<TodoState> emit) async {\r\n    try {\r\n      emit(TodoLoading());\r\n\r\n      final result = await deleteTodoUseCase(event.id);\r\n\r\n      result.fold(\r\n        (failure) => emit(TodoError(failure.errorMessage)),\r\n        (todos) {\r\n          // if (state is TodoLoaded) {\r\n          //   final updatedTodos = (state as TodoLoaded)\r\n          //       .todos\r\n          //       .where((todo) => todo.id != event.id)\r\n          //       .toList();\r\n          emit(TodoLoaded(todos));\r\n          // }\r\n        },\r\n      );\r\n    } catch (e) {\r\n      emit(TodoError('Failed to delete todo'));\r\n    }\r\n  }\r\n\r\n  // Event handler for ToggleTodo\r\n  Future<void> _onToggleTodo(ToggleTodo event, Emitter<TodoState> emit) async {\r\n    try {\r\n      emit(TodoLoading());\r\n\r\n      final result = await toggleTodoUseCase.call(event.id);\r\n\r\n      print('PRINT $result');\r\n      result.fold(\r\n        (failure) => emit(TodoError(failure.errorMessage)),\r\n        (todos) {\r\n          // if (state is TodoLoaded) {\r\n          //   final updatedTodos = (state as TodoLoaded)\r\n          //       .todos\r\n          //       .map((t) => t.id == todo.id ? todo : t)\r\n          //       .toList();\r\n          emit(TodoLoaded(todos));\r\n          // }\r\n        },\r\n      );\r\n    } catch (e) {\r\n      emit(TodoError('Failed to toggle todo'));\r\n    }\r\n  }\r\n}\r\n",
+      "info": {
+        "size": 3612,
+        "last_modified": "2025-08-25T18:25:03.7096145",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "features\\todo\\presentation\\bloc\\todo_event.dart",
+      "content": "import '../../../../core/params/todo_params.dart';\r\n\r\nabstract class TodoEvent {}\r\n\r\nclass LoadTodos extends TodoEvent {}\r\n\r\nclass AddTodoEvent extends TodoEvent {\r\n  final TodoParams params;\r\n  AddTodoEvent(this.params);\r\n}\r\n\r\nclass DeleteTodo extends TodoEvent {\r\n  final String id;\r\n  DeleteTodo(this.id);\r\n}\r\n\r\nclass ToggleTodo extends TodoEvent {\r\n  final String id;\r\n  ToggleTodo(this.id);\r\n}\r\n",
+      "info": {
+        "size": 400,
+        "last_modified": "2025-08-25T18:25:03.720616",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "features\\todo\\presentation\\bloc\\todo_state.dart",
+      "content": "import '../../domain/entities/todo_entity.dart';\r\n\r\nabstract class TodoState {}\r\n\r\nclass TodoInitial extends TodoState {}\r\n\r\nclass TodoLoading extends TodoState {}\r\n\r\nclass TodoLoaded extends TodoState {\r\n  final List<TodoEntity> todos;\r\n  TodoLoaded(this.todos);\r\n}\r\n\r\nclass TodoError extends TodoState {\r\n  final String message;\r\n  TodoError(this.message);\r\n}\r\n",
+      "info": {
+        "size": 363,
+        "last_modified": "2025-08-25T18:25:03.7326148",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "features\\todo\\presentation\\screens\\todo_list_screen.dart",
+      "content": "import 'package:clean_architecture_practice/core/params/todo_params.dart';\r\nimport 'package:clean_architecture_practice/core/utils/app_colors.dart';\r\nimport 'package:clean_architecture_practice/features/todo/presentation/bloc/todo_bloc.dart';\r\nimport 'package:clean_architecture_practice/features/todo/presentation/bloc/todo_event.dart';\r\nimport 'package:clean_architecture_practice/features/todo/presentation/bloc/todo_state.dart';\r\nimport 'package:flutter/material.dart';\r\nimport 'package:flutter_bloc/flutter_bloc.dart';\r\n\r\nclass TodoListScreen extends StatelessWidget {\r\n  const TodoListScreen({super.key});\r\n\r\n  @override\r\n  Widget build(BuildContext context) {\r\n    final colors = AppColors.todoColors;\r\n    return Scaffold(\r\n      appBar: AppBar(\r\n        title: const Text('Todo List'),\r\n        centerTitle: true,\r\n      ),\r\n      body: BlocBuilder<TodoBloc, TodoState>(\r\n        builder: (context, state) {\r\n          if (state is TodoLoading) {\r\n            return const Center(child: CircularProgressIndicator());\r\n          } else if (state is TodoError) {\r\n            return Center(child: Text(state.message));\r\n          } else if (state is TodoLoaded) {\r\n            final todos = state.todos;\r\n            if (todos.isEmpty) {\r\n              return const Center(child: Text('No todos yet.'));\r\n            }\r\n\r\n            return ListView.builder(\r\n              padding: const EdgeInsets.all(16),\r\n              itemCount: todos.length,\r\n              itemBuilder: (context, index) {\r\n                final todo = todos[index];\r\n                final bgColor = colors[index % colors.length];\r\n                const textColor = Colors.black87;\r\n                print('TODO ID ${todo.id}');\r\n                return Container(\r\n                  margin: const EdgeInsets.symmetric(vertical: 10),\r\n                  decoration: BoxDecoration(\r\n                    color: bgColor,\r\n                    borderRadius: BorderRadius.circular(16),\r\n                    boxShadow: [\r\n                      BoxShadow(\r\n                        color: bgColor.withOpacity(0.5),\r\n                        blurRadius: 8,\r\n                        offset: const Offset(0, 4),\r\n                      ),\r\n                    ],\r\n                  ),\r\n                  child: ListTile(\r\n                    contentPadding: const EdgeInsets.symmetric(\r\n                        horizontal: 20, vertical: 14),\r\n                    leading: Icon(\r\n                      todo.isDone\r\n                          ? Icons.check_circle\r\n                          : Icons.radio_button_unchecked,\r\n                      color: todo.isDone\r\n                          ? Colors.green.shade700\r\n                          : Colors.grey.shade800,\r\n                      size: 30,\r\n                    ),\r\n                    title: Text(\r\n                      todo.title,\r\n                      style: TextStyle(\r\n                        fontSize: 16,\r\n                        fontWeight: FontWeight.w600,\r\n                        decoration:\r\n                            todo.isDone ? TextDecoration.lineThrough : null,\r\n                        color: textColor,\r\n                      ),\r\n                    ),\r\n                    subtitle: Text(\r\n                      'Due: Tomorrow',\r\n                      style: TextStyle(\r\n                        color: textColor.withOpacity(0.7),\r\n                        fontSize: 13,\r\n                      ),\r\n                    ),\r\n                    trailing: IconButton(\r\n                      icon: const Icon(Icons.delete_outline,\r\n                          color: Colors.redAccent),\r\n                      onPressed: () {\r\n                        context.read<TodoBloc>().add(DeleteTodo(todo.id));\r\n                      },\r\n                    ),\r\n                    onTap: () {\r\n                      print('PRINTT::::');\r\n                      print('ID ${todo.id}');\r\n                      context.read<TodoBloc>().add(ToggleTodo(todo.id));\r\n                    },\r\n                  ),\r\n                );\r\n              },\r\n            );\r\n          }\r\n\r\n          return const SizedBox.shrink();\r\n        },\r\n      ),\r\n      floatingActionButton: FloatingActionButton.extended(\r\n        onPressed: () {\r\n          _showAddTodoDialog(context);\r\n        },\r\n        icon: const Icon(Icons.add),\r\n        label: const Text('Add Todo'),\r\n      ),\r\n    );\r\n  }\r\n\r\n  void _showAddTodoDialog(BuildContext context) {\r\n    final TextEditingController controller = TextEditingController();\r\n\r\n    showDialog(\r\n      context: context,\r\n      builder: (ctx) {\r\n        return AlertDialog(\r\n          title: const Text('Add New Todo'),\r\n          content: TextField(\r\n            controller: controller,\r\n            autofocus: true,\r\n            decoration: const InputDecoration(hintText: 'Enter todo title'),\r\n          ),\r\n          actions: [\r\n            TextButton(\r\n              onPressed: () {\r\n                Navigator.of(ctx).pop();\r\n              },\r\n              child: const Text('Cancel'),\r\n            ),\r\n            ElevatedButton(\r\n              onPressed: () {\r\n                final title = controller.text.trim();\r\n                if (title.isNotEmpty) {\r\n                  context.read<TodoBloc>().add(AddTodoEvent(TodoParams(\r\n                      title: title,\r\n                      id: DateTime.now().microsecondsSinceEpoch.toString())));\r\n                }\r\n                Navigator.of(ctx).pop();\r\n              },\r\n              child: const Text('Add'),\r\n            ),\r\n          ],\r\n        );\r\n      },\r\n    );\r\n  }\r\n}\r\n",
+      "info": {
+        "size": 5591,
+        "last_modified": "2025-08-25T18:25:03.7486162",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "main.dart",
+      "content": "import 'package:clean_architecture_practice/core/navigations/app_router.dart';\r\nimport 'package:clean_architecture_practice/core/services/service_locator.dart';\r\nimport 'package:flutter/material.dart';\r\n\r\nvoid main() {\r\n  WidgetsFlutterBinding.ensureInitialized();\r\n  setupLocator();\r\n  runApp(const MyApp());\r\n}\r\n\r\nclass MyApp extends StatelessWidget {\r\n  const MyApp({super.key});\r\n  @override\r\n  Widget build(BuildContext context) {\r\n    return MaterialApp.router(\r\n      debugShowCheckedModeBanner: false,\r\n      routerConfig: AppRouter.goRouter,\r\n      title: 'Clean Architecture Practice',\r\n      theme: ThemeData(primarySwatch: Colors.blue),\r\n    );\r\n  }\r\n}\r\n",
+      "info": {
+        "size": 666,
+        "last_modified": "2025-08-25T18:25:03.7976137",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "shared\\widgets\\primary_button.dart",
+      "content": "// lib/core/widgets/primary_button.dart\r\nimport 'package:flutter/material.dart';\r\n\r\nclass PrimaryButton extends StatelessWidget {\r\n  final String label;\r\n  final VoidCallback onPressed;\r\n  final IconData? icon;\r\n\r\n  const PrimaryButton({\r\n    super.key,\r\n    required this.label,\r\n    required this.onPressed,\r\n    this.icon,\r\n  });\r\n\r\n  @override\r\n  Widget build(BuildContext context) {\r\n    return Padding(\r\n      padding: const EdgeInsets.symmetric(vertical: 8.0),\r\n      child: SizedBox(\r\n        width: double.infinity,\r\n        child: ElevatedButton.icon(\r\n          style: ElevatedButton.styleFrom(\r\n            padding:\r\n                const EdgeInsets.symmetric(vertical: 16.0, horizontal: 24.0),\r\n            backgroundColor: Theme.of(context).colorScheme.primary,\r\n            foregroundColor: Colors.white,\r\n            shape: RoundedRectangleBorder(\r\n              borderRadius: BorderRadius.circular(12),\r\n            ),\r\n            elevation: 4,\r\n          ),\r\n          icon: icon != null ? Icon(icon) : const SizedBox.shrink(),\r\n          label: Text(\r\n            label,\r\n            style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600),\r\n          ),\r\n          onPressed: onPressed,\r\n        ),\r\n      ),\r\n    );\r\n  }\r\n}\r\n",
+      "info": {
+        "size": 1257,
+        "last_modified": "2025-08-25T18:25:03.8056146",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    },
+    {
+      "path": "shared\\widgets\\scaffold_wrapper.dart",
+      "content": "import 'dart:ui';\r\n\r\nimport 'package:flutter/material.dart';\r\n\r\nimport '../../core/utils/assets.dart';\r\n\r\nclass ScaffoldWrapper extends StatelessWidget {\r\n  final Scaffold child;\r\n\r\n  const ScaffoldWrapper({\r\n    super.key,\r\n    required this.child,\r\n  });\r\n\r\n  @override\r\n  Widget build(BuildContext context) {\r\n    return Scaffold(\r\n      body: Container(\r\n        decoration: BoxDecoration(\r\n          image: DecorationImage(\r\n            image: AssetImage(AssetConstants.backgroundImage),\r\n            fit: BoxFit.cover,\r\n          ),\r\n        ),\r\n        child: BackdropFilter(\r\n          filter: ImageFilter.blur(sigmaX: 5, sigmaY: 5),\r\n          child: child,\r\n        ),\r\n      ),\r\n    );\r\n  }\r\n}\r\n",
+      "info": {
+        "size": 706,
+        "last_modified": "2025-08-25T18:25:03.8176179",
+        "mime_type": "text/plain",
+        "extension": ".dart"
+      }
+    }
+  ]
+}
